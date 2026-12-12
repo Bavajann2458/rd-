@@ -2,7 +2,7 @@ name: run-b
 
 on:
   schedule:
-    - cron: "0 */6 * * *"      # start a fresh run every 6 hours (a job can live max 6h)
+    - cron: "0 * * * *"      # start a fresh run every hours (a job can live max 6h)
   workflow_dispatch:            # lets you start it by hand from the Actions tab
 
 concurrency:
